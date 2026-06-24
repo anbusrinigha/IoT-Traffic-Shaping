@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.pcap
+*.cap
+*.tmp
+*.swp
+results/*
+pcaps/*
